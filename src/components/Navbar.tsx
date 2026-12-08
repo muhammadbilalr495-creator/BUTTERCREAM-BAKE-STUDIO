@@ -106,7 +106,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             type="button"
             onClick={onOpenCustomBuilder}
-           className="hidden sm:inline-flex items-center justify-center whitespace-nowrap shrink-0 ml-1 rounded-full border border-[#C0A468] bg-[#FFFDF9] px-3 sm:px-4 py-1.5 sm:py-2 text-xs font-semibold tracking-wider text-[#2B1E1A]"
+          className="hidden sm:inline-flex items-center justify-center whitespace-nowrap shrink-0 max-w-full ml-1 rounded-full border border-[#C0A468] bg-[#FFFDF9] px-3 sm:px-4 py-1.5 sm:py-2 text-xs font-semibold tracking-wider text-[#2B1E1A]"
           >
             Custom Order
           </button>
