@@ -1,7 +1,7 @@
 import { CategoryId, ClientDiaryReview, Product } from '../types/bakery';
 
 export const HERO_IMAGE = '/BUTTERCREAM-BAKE-STUDIO/src/assets/images/hero_bakery_table_1796722328635.jpg';
-export const STUDIO_LOGO = '/assets/aistudio/bb_7753e727.jpg';
+export const STUDIO_LOGO = '/BUTTERCREAM-BAKE-STUDIO/assets/aistudio/bb_7753e727.jpg';
 
 export const CATEGORIES: { id: CategoryId; label: string }[] = [
   { id: 'all', label: 'All' },
