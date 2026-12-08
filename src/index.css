@@ -34,3 +34,16 @@
 .text-balance {
   text-wrap: balance;
 }
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
